@@ -35,6 +35,7 @@ CC0 = No copyright, 100% free to use for any purpose even commercially. [Learn m
 
 - [freesound](https://freesound.org/search/?q=&f=%20license:%22Creative+Commons+0%22) - Note: You have to search specifically for CC0
 - [Free Music Archive](https://freemusicarchive.org/search?adv=1&music-filter-public-domain=1) - Search 5400+ public domain songs on FMA
+- [Slap Alert free sounds](https://slapalert.com/sounds) - 64 CC0 sound effects (notification, alarm, UI click, retro game, cartoon) in MP3, WAV, OGG and more
 - [Musopen](https://musopen.org/) Search royalty free music, sheet music, and textbooks
 
 ## ETC
