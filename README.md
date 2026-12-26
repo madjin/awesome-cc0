@@ -35,6 +35,7 @@ CC0 = No copyright, 100% free to use for any purpose even commercially. [Learn m
 
 - [freesound](https://freesound.org/search/?q=&f=%20license:%22Creative+Commons+0%22) - Note: You have to search specifically for CC0
 - [Free Music Archive](https://freemusicarchive.org/search?adv=1&music-filter-public-domain=1) - Search 5400+ public domain songs on FMA
+- [Free Studio Packs (CC0)](https://github.com/haidood/free-studio-packs-cc0) - Public domain CC0 repository with 50 original MIDI clips across 5 genres, REAPER templates, 16 stereo convolution IRs, and a 45-WAV drum kit
 - [Musopen](https://musopen.org/) Search royalty free music, sheet music, and textbooks
 
 ## ETC
